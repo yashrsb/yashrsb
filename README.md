@@ -2,17 +2,17 @@
   <img src="./images/banner.png" alt="Banner" style="max-width: 100%; height: auto;" />
 </p>
 
-# 👋 Hi there, I'm <span style="color:red;">Yash</span> 🚀
+# 👋 Hi there, I'm <span style="color:red;">Yash Raj Singh Bisht</span> 🚀
 
-I'm a **Software Engineer** passionate about building scalable systems. I love solving problems and making technology more efficient.
+Senior Software Engineer based in India with 5 years of experience shipping reliable Node.js and TypeScript backends. I build event-driven microservices on AWS and Kubernetes, using PostgreSQL, MongoDB, and GraphQL to reduce latency and simplify scaling.
 
-- 🌱 Currently learning **Nx** and **Neo4J DB**.
+- 🌱 Currently learning **AI Concepts** and **Embeddings**.
 - 💬 Ask me anything tech-related.
-- ⚡ Fun fact: I enjoy working on **open-source projects** and automating workflows.
+- ⚡ Fun fact: I enjoy working on **open-source projects** and exploring **cloud technologies**.
 
 ## Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-raj-singh-b-2b229a198/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yrajsingh0001@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-raj-singh-b-2b229a198/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yrajsingh0001@gmail.com) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/YRaj001/)
 
 [![Profile views](https://komarev.com/ghpvc/?username=yashrsb&label=Profile%20views&color=318CE7&style=for-the-badge)](https://github.com/yashrsb)
 [![Total stars](https://custom-icon-badges.herokuapp.com/badge/dynamic/json?logo=star&color=318CE7&labelColor=505050&label=Stars&style=for-the-badge&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/yashrsb)](https://api.github-star-counter.workers.dev/user/yashrsb)
