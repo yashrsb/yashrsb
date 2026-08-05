@@ -2,62 +2,22 @@
   <img src="./images/banner.png" alt="Banner" style="max-width: 100%; height: auto;" />
 </p>
 
-<h1 align="center">👋 Hi there, I'm <span style="color:red;">Yash</span> 🚀</h1>
+# 👋 Hi there, I'm <span style="color:red;">Yash Raj Singh Bisht</span> 🚀
 
-I'm a **Software Engineer** passionate about building scalable systems. I love solving problems and making technology more efficient.
+Senior Software Engineer based in Delhi, India with 5 years of experience shipping reliable Node.js and TypeScript backends. I build event-driven microservices on AWS and Kubernetes, using PostgreSQL, MongoDB, and GraphQL to reduce latency and simplify scaling.
 
-- 🌱 Currently learning **Nx** and **Neo4J DB**.
+- 🌱 Currently learning **AI Concepts** and **Embeddings**.
 - 💬 Ask me anything tech-related.
-- ⚡ Fun fact: I enjoy working on **open-source projects** and automating workflows.
+- ⚡ Fun fact: I enjoy working on **open-source projects** and exploring **cloud technologies**.
 
-<h3>🌟 Connect with Me:</h3>
-  <a href="https://www.linkedin.com/in/yash-raj-singh-b-2b229a198/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:yrajsingh0001@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+## Connect with Me
 
-<a href="https://github.com/yashrsb">
-  <img width="150px" 
-       src="https://komarev.com/ghpvc/?username=yashrsb&label=Profile%20views&color=318CE7&style=for-the-badge" 
-       alt="Profile views" /></a>
-<a href="https://api.github-star-counter.workers.dev/user/yashrsb">
-  <img width="115px" 
-       alt="Total stars" 
-       title="Total stars on GitHub" 
-       src="https://custom-icon-badges.herokuapp.com/badge/dynamic/json?logo=star&color=318CE7&labelColor=505050&label=Stars&style=for-the-badge&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/yashrsb" /></a>
-<a href="https://github.com/yashrsb?tab=followers">
-  <img width="147px" 
-       alt="Followers" 
-       title="Follow me on GitHub" 
-       src="https://custom-icon-badges.herokuapp.com/github/followers/yashrsb?color=318CE7&labelColor=505050&style=for-the-badge&logo=person-add&label=Followers&logoColor=white" /></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-raj-singh-b-2b229a198/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yrajsingh0001@gmail.com) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/YRaj001/) [![Resume](https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/user-attachments/files/30660899/Yash-Resume.pdf)
 
-<br/>
-<br/>
-<h1 align="center">🚀 Tech Stack</h1>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(50px, 1fr)); gap: 10px; justify-content: center; text-align: center; width: 80%; margin: auto;">
-  <img src="https://skillicons.dev/icons?i=,," 
-       alt="Tech Stack" />
-</div>
+## 🚀 Tech Stack
+
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,python,c,javascript,graphql,postgres,mongodb,html" /><br>
-    <img src="https://skillicons.dev/icons?i=sqlite,graphql,typescript,nestjs,golang,css,aws,docker,gcp" /><br>
-    <img src="https://skillicons.dev/icons?i=cpp,kafka,git,gitlab,vscode,postman,firebase,notion,atom" /><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,typescript,javascript,graphql,postgres,mongodb,sqlserver,redis" /><br>
+  <img src="https://skillicons.dev/icons?i=nestjs,react,aws,docker,kubernetes,git,kafka,grpc,python" /><br>
+  <img src="https://skillicons.dev/icons?i=golang,sql,systemdesign" />
 </div>
-<br/>
-<br/>
-<h1 align="center"> 💡 Quote of the Day</h1>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" />
-</p>
-
-<h1 align="center">💰 Support Me</h1>
-<p align="center">
-  <a href="" target="_blank">
-    <a href="https://www.buymeacoffee.com/yashrsb"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" width="180" alt="yashrsb" /></a>
-
-</p>
-
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" height=0.4/>
