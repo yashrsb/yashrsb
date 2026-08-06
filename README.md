@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./images/banner.png" alt="Banner" style="max-width: 100%; height: auto;" />
+  <img src="./images/banner.png" alt="Banner" style="max-width: 100%; max-height: 240px; height: auto; object-fit: cover;" />
 </p>
 
 # 👋 Hi there, I'm <span style="color:red;">Yash Raj Singh Bisht</span> 🚀
@@ -8,6 +8,20 @@ Backend Software Engineer with 5 years of experience designing scalable APIs, di
 
 - 💬 Ask me anything tech-related.
 - ⚡ Fun fact: I enjoy working on **open-source projects** and exploring **cloud technologies**.
+
+## 🔗 Connect with Me
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/yash-raj-singh-b-2b229a198/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:yrajsingh0001@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://your-portfolio-url.com">
+    <img src="https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
+  </a>
+</div>
 
 ## 🏗️ What I Build
 
@@ -31,19 +45,16 @@ Backend Software Engineer with 5 years of experience designing scalable APIs, di
 <div align="center">
   <img src="https://skillicons.dev/icons?i=javascript,typescript,python,sql,golang" />
 </div>
-
 ### Backend
 <div align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,graphql,grpc,react" /><br>
   <sub>REST APIs</sub>
 </div>
-
 ### Cloud & DevOps
 <div align="center">
   <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes" /><br>
   <sub>CI/CD</sub>
 </div>
-
 ### Databases & Tools
 <div align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlserver,redis,git,kafka,systemdesign" /><br>
@@ -76,17 +87,3 @@ Backend Software Engineer with 5 years of experience designing scalable APIs, di
 - Improving **distributed systems** design and reliability
 - Contributing to **open-source** projects
 - Preparing advanced **backend architecture** projects
-
-## 🔗 Connect with Me
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/yash-raj-singh-b-2b229a198/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:yrajsingh0001@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://your-portfolio-url.com">
-    <img src="https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
-  </a>
-</div>
