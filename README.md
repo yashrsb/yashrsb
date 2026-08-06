@@ -25,12 +25,12 @@ Backend Software Engineer with 5 years of experience designing scalable APIs, di
 
 ## 🏗️ What I Build
 
-✔ Scalable REST, GraphQL & gRPC APIs
-✔ Event-driven microservices
-✔ Distributed cloud systems
-✔ Database architecture & optimization
-✔ AWS & Kubernetes deployments
-✔ Observability & performance engineering
+- ✔ Scalable REST, GraphQL & gRPC APIs
+- ✔ Event-driven microservices
+- ✔ Distributed cloud systems
+- ✔ Database architecture & optimization
+- ✔ AWS & Kubernetes deployments
+- ✔ Observability & performance engineering
 
 ## 🏆 Featured Projects
 
