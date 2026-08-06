@@ -4,23 +4,24 @@
 
 # 👋 Hi there, I'm <span style="color:red;">Yash Raj Singh Bisht</span> 🚀
 
-Senior Software Engineer based in Delhi, India with 5 years of experience shipping reliable Node.js and TypeScript backends. I build event-driven microservices on AWS and Kubernetes, using PostgreSQL, MongoDB, and GraphQL to reduce latency and simplify scaling. Currently learning AI Concepts and Embeddings.
+Senior Software Engineer based in Delhi, India with 5 years of experience shipping reliable Node.js and TypeScript backends. I build event-driven microservices on AWS and Kubernetes, using PostgreSQL, MongoDB, and GraphQL to reduce latency and simplify scaling.
 
+- 🌱 Currently learning **AI Concepts** and **Embeddings**.
 - 💬 Ask me anything tech-related.
 - ⚡ Fun fact: I enjoy working on **open-source projects** and exploring **cloud technologies**.
 
 ## 🏗️ What I Build
 
-- Built scalable **Backend APIs** (REST, GraphQL, gRPC) with Node.js and TypeScript
-- Designed **Distributed systems** deployed on AWS and Kubernetes
-- Developed **Microservices** for high-throughput, fault-tolerant applications
-- Implemented **Event-driven architecture** using Kafka and queue-based processing
-- Optimized **Database design** and queries across PostgreSQL, SQL Server, MongoDB
-- Improved **Performance** through query optimization and system tuning
-- Managed **Cloud deployments** on AWS with Docker and Kubernetes
-- Built **Observability** pipelines with OpenTelemetry and distributed tracing
+- Build scalable **Backend APIs** (REST, GraphQL, gRPC) with Node.js and TypeScript
+- Design and maintain **Distributed systems** on AWS and Kubernetes
+- Develop **Microservices** for high-throughput, fault-tolerant applications
+- Implement **Event-driven architecture** with Kafka and queue-based systems
+- Optimize **Database design** and queries across PostgreSQL, SQL Server, MongoDB
+- Tune **Performance** through query optimization and system architecture
+- Manage **Cloud deployments** on AWS with Docker and Kubernetes
+- Instrument **Observability** with OpenTelemetry, Kafka, and distributed tracing
 
-## Connect with Me
+## 🔗 Connect with Me
 
 <div align="center">
   <a href="https://www.linkedin.com/in/yash-raj-singh-b-2b229a198/">
@@ -80,15 +81,15 @@ Senior Software Engineer based in Delhi, India with 5 years of experience shippi
 <table>
   <tr>
     <td valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=yashrsb&theme=radical" alt="GitHub Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=yashrsb&theme=radical" alt="GitHub Stats" width="420" />
     </td>
     <td valign="top">
-      <img src="https://streak-stats.demolab.com?user=yashrsb&theme=tokyonight" alt="Streak Stats" />
+      <img src="https://streak-stats.demolab.com?user=yashrsb&theme=tokyonight" alt="Streak Stats" width="340" />
     </td>
   </tr>
   <tr>
     <td colspan="2">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrsb&theme=radical&layout=compact" alt="Top Languages" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrsb&theme=radical&layout=compact" alt="Top Languages" width="680" />
     </td>
   </tr>
 </table>
