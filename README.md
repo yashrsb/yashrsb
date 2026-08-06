@@ -9,6 +9,17 @@ Senior Software Engineer based in Delhi, India with 5 years of experience shippi
 - 💬 Ask me anything tech-related.
 - ⚡ Fun fact: I enjoy working on **open-source projects** and exploring **cloud technologies**.
 
+## 🏗️ What I Build
+
+- Built scalable **Backend APIs** (REST, GraphQL, gRPC) with Node.js and TypeScript
+- Designed **Distributed systems** deployed on AWS and Kubernetes
+- Developed **Microservices** for high-throughput, fault-tolerant applications
+- Implemented **Event-driven architecture** using Kafka and queue-based processing
+- Optimized **Database design** and queries across PostgreSQL, SQL Server, MongoDB
+- Improved **Performance** through query optimization and system tuning
+- Managed **Cloud deployments** on AWS with Docker and Kubernetes
+- Built **Observability** pipelines with OpenTelemetry and distributed tracing
+
 ## Connect with Me
 
 <div align="center">
