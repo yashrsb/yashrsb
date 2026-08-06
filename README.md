@@ -4,9 +4,8 @@
 
 # 👋 Hi there, I'm <span style="color:red;">Yash Raj Singh Bisht</span> 🚀
 
-Senior Software Engineer based in Delhi, India with 5 years of experience shipping reliable Node.js and TypeScript backends. I build event-driven microservices on AWS and Kubernetes, using PostgreSQL, MongoDB, and GraphQL to reduce latency and simplify scaling.
+Backend Software Engineer with 5 years of experience designing scalable APIs, distributed systems, and cloud-native microservices. I primarily work with Node.js, TypeScript, AWS, Kubernetes, PostgreSQL, and GraphQL while exploring AI and modern backend architecture.
 
-- 🌱 Currently learning **AI Concepts** and **Embeddings**.
 - 💬 Ask me anything tech-related.
 - ⚡ Fun fact: I enjoy working on **open-source projects** and exploring **cloud technologies**.
 
