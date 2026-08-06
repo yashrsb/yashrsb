@@ -53,6 +53,13 @@ Senior Software Engineer based in Delhi, India with 5 years of experience shippi
   <sub>OpenTelemetry</sub>
 </div>
 
+## 🎯 Currently Working On
+
+- Deepening expertise in **AI Concepts** and **Embeddings**
+- Improving **distributed systems** design and reliability
+- Contributing to **open-source** projects
+- Preparing advanced **backend architecture** projects
+
 ## 🏆 Featured Projects
 
 | Project | Description | Tech Stack | Status | Repository |
