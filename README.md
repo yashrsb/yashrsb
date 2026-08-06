@@ -18,19 +18,12 @@ Backend Software Engineer with 5 years of experience designing scalable APIs, di
 ✔ AWS & Kubernetes deployments
 ✔ Observability & performance engineering
 
-## 🔗 Connect with Me
+## 🏆 Featured Projects
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/yash-raj-singh-b-2b229a198/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:yrajsingh0001@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://your-portfolio-url.com">
-    <img src="https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
-  </a>
-</div>
+| Project | Description | Tech Stack | Status | Repository |
+|---------|-------------|------------|--------|------------|
+| [**Personal Portfolio Website**](#) | Full-stack portfolio with admin dashboard and content import from YAML | `React` `Node.js` `Express` `PostgreSQL` `Prisma` `Docker` | Live | [GitHub](#) |
+| [**Automated Trip Assignment Engine**](#) | High-throughput trip assignment system for transportation platforms | `Node.js` `TypeScript` `SQL Server` `Kafka` `gRPC` `AWS` | Live | [GitHub](#) |
 
 ## 🚀 Tech Stack
 
@@ -84,9 +77,16 @@ Backend Software Engineer with 5 years of experience designing scalable APIs, di
 - Contributing to **open-source** projects
 - Preparing advanced **backend architecture** projects
 
-## 🏆 Featured Projects
+## 🔗 Connect with Me
 
-| Project | Description | Tech Stack | Status | Repository |
-|---------|-------------|------------|--------|------------|
-| [**Personal Portfolio Website**](#) | Full-stack portfolio with admin dashboard and content import from YAML | `React` `Node.js` `Express` `PostgreSQL` `Prisma` `Docker` | Live | [GitHub](#) |
-| [**Automated Trip Assignment Engine**](#) | High-throughput trip assignment system for transportation platforms | `Node.js` `TypeScript` `SQL Server` `Kafka` `gRPC` `AWS` | Live | [GitHub](#) |
+<div align="center">
+  <a href="https://www.linkedin.com/in/yash-raj-singh-b-2b229a198/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:yrajsingh0001@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://your-portfolio-url.com">
+    <img src="https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
+  </a>
+</div>
