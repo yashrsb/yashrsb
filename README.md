@@ -56,15 +56,15 @@ Backend Software Engineer with 5 years of experience designing scalable APIs, di
 <table>
   <tr>
     <td valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=yashrsb&theme=radical" alt="GitHub Stats" width="420" />
+      <img src="https://github-readme-stats.vercel.app/api?username=yashrsb&theme=radical&hide_border=true&border_radius=10&show_icons=true&include_all_commits=true" alt="GitHub Stats" width="420" />
     </td>
     <td valign="top">
-      <img src="https://streak-stats.demolab.com?user=yashrsb&theme=tokyonight" alt="Streak Stats" width="340" />
+      <img src="https://streak-stats.demolab.com?user=yashrsb&theme=tokyonight&hide_border=true&border_radius=10" alt="Streak Stats" width="340" />
     </td>
   </tr>
   <tr>
     <td colspan="2">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrsb&theme=radical&layout=compact" alt="Top Languages" width="680" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrsb&theme=radical&layout=compact&hide_border=true&border_radius=10&show_icons=true&include_all_commits=true" alt="Top Languages" width="680" />
     </td>
   </tr>
 </table>
