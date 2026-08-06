@@ -63,6 +63,26 @@ Senior Software Engineer based in Delhi, India with 5 years of experience shippi
   <sub>OpenTelemetry</sub>
 </div>
 
+## 📊 GitHub Statistics
+
+<div align="center">
+<table>
+  <tr>
+    <td valign="top">
+      <img src="https://github-readme-stats.vercel.app/api?username=yashrsb&theme=radical" alt="GitHub Stats" />
+    </td>
+    <td valign="top">
+      <img src="https://streak-stats.demolab.com?user=yashrsb&theme=tokyonight" alt="Streak Stats" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrsb&theme=radical&layout=compact" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
+</div>
+
 ## 🎯 Currently Working On
 
 - Deepening expertise in **AI Concepts** and **Embeddings**
