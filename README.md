@@ -11,14 +11,12 @@ Backend Software Engineer with 5 years of experience designing scalable APIs, di
 
 ## 🏗️ What I Build
 
-- Build scalable **Backend APIs** (REST, GraphQL, gRPC) with Node.js and TypeScript
-- Design and maintain **Distributed systems** on AWS and Kubernetes
-- Develop **Microservices** for high-throughput, fault-tolerant applications
-- Implement **Event-driven architecture** with Kafka and queue-based systems
-- Optimize **Database design** and queries across PostgreSQL, SQL Server, MongoDB
-- Tune **Performance** through query optimization and system architecture
-- Manage **Cloud deployments** on AWS with Docker and Kubernetes
-- Instrument **Observability** with OpenTelemetry, Kafka, and distributed tracing
+✔ Scalable REST, GraphQL & gRPC APIs
+✔ Event-driven microservices
+✔ Distributed cloud systems
+✔ Database architecture & optimization
+✔ AWS & Kubernetes deployments
+✔ Observability & performance engineering
 
 ## 🔗 Connect with Me
 
