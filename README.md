@@ -39,36 +39,21 @@ Backend Software Engineer with 5 years of experience designing scalable APIs, di
   <img src="https://skillicons.dev/icons?i=javascript,typescript,python,sql,golang" />
 </div>
 
-### Frontend
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react" />
-</div>
-
 ### Backend
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,graphql,grpc" /><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,graphql,grpc,react" /><br>
   <sub>REST APIs</sub>
 </div>
 
-### Databases
+### Cloud & DevOps
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlserver,redis" />
-</div>
-
-### Cloud
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=aws" />
-</div>
-
-### DevOps
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes" /><br>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes" /><br>
   <sub>CI/CD</sub>
 </div>
 
-### Tools
+### Databases & Tools
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git,kafka,systemdesign" /><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlserver,redis,git,kafka,systemdesign" /><br>
   <sub>OpenTelemetry</sub>
 </div>
 
