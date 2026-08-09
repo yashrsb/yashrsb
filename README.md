@@ -2,7 +2,7 @@
   <img src="./images/banner.png" alt="Banner" style="max-width: 100%; max-height: 240px; height: auto; object-fit: cover;" />
 </p>
 
-# 👋 Hi there, I'm <span style="color:red;">Yash Raj Singh Bisht</span> 🚀
+# 👋 Hi there, I'm <span style="color:red;">Yash Raj</span> 🚀
 
 Senior Software Engineer with 5 years of experience designing scalable APIs, distributed systems, and cloud-native microservices. I primarily work with Node.js, TypeScript, AWS, Kubernetes, PostgreSQL, and GraphQL while exploring AI and modern backend architecture.
 
