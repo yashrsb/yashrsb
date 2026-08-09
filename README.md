@@ -49,22 +49,11 @@ Senior Software Engineer with 5 years of experience designing scalable APIs, dis
 ## 📊 GitHub Statistics
 
 <div align="center">
-<table>
-  <tr>
-    <td valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=yashrsb&theme=radical&hide_border=true&border_radius=10&show_icons=true&include_all_commits=true" alt="GitHub Stats" width="420" />
-    </td>
-    <td valign="top">
-      <img src="https://streak-stats.demolab.com?user=yashrsb&theme=tokyonight&hide_border=true&border_radius=10" alt="Streak Stats" width="340" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrsb&theme=radical&layout=compact&hide_border=true&border_radius=10&show_icons=true&include_all_commits=true" alt="Top Languages" width="680" />
-    </td>
-  </tr>
-</table>
+  <img src="https://streak-stats.demolab.com?user=yashrsb&hide_border=true&border_radius=10" height="165" alt="GitHub Streak" />
 </div>
+
+<br>
+
 
 ## 🎯 Currently Working On
 
