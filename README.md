@@ -42,7 +42,7 @@ Senior Software Engineer with 5 years of experience designing scalable APIs, dis
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,kafka,postman,aws,kubernetes" />
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,kafka,postman,npm,bootstrap" />
 
 </div>
 
